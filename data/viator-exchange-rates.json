@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-25T10:24:00.000Z",
+  "rates": [
+    {
+      "sourceCurrency": "THB",
+      "targetCurrency": "USD",
+      "rate": 0.0302002922,
+      "lastUpdated": "2026-12-24T23:59:59Z",
+      "expiry": "2026-12-26T01:09:59Z"
+    },
+    {
+      "sourceCurrency": "USD",
+      "targetCurrency": "USD",
+      "rate": 1,
+      "lastUpdated": "2026-12-24T23:59:59Z",
+      "expiry": "2026-12-26T01:09:59Z"
+    }
+  ]
+}

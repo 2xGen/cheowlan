@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-12-25T10:19:43.125Z",
+  "prices": {
+    "110534P19": {
+      "amount": 3589.75,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "110534P603": {
+      "amount": 3807.83,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "9574P501": {
+      "amount": 13974.36,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "9574P262": {
+      "amount": 3333.34,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "9574P166": {
+      "amount": 11558.45,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "452995P23": {
+      "amount": 4500,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "75685P18": {
+      "amount": 11940,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "106324P2": {
+      "amount": 3800,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "106324P1": {
+      "amount": 6400,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "5567066P21": {
+      "amount": 3680,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "110534P891": {
+      "amount": 4750,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "5677291P14": {
+      "amount": 3900,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "303382P9": {
+      "amount": 5200,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "27613P26": {
+      "amount": 12500,
+      "currency": "THB",
+      "unit": "person"
+    },
+    "29454P138": {
+      "amount": 686.09,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5557610P22": {
+      "amount": 168,
+      "currency": "USD",
+      "unit": "person"
+    }
+  }
+}

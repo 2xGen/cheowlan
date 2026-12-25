@@ -1,0 +1,201 @@
+{
+  "importedAt": "2026-12-25T10:19:02.927Z",
+  "products": {
+    "303382P9": {
+      "productCode": "303382P9",
+      "productUrl": "https://www.viator.com/tours/Surat-Thani/Khao-Sok-Overnight-Cheow-Lan-Lake-Floating-House-and-Coral-Cave/d32631-303382P9?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": null
+    },
+    "106324P2": {
+      "productCode": "106324P2",
+      "productUrl": "https://www.viator.com/tours/Surat-Thani/2-day-1-night-Lake-Tour-basic/d32631-106324P2?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.2,
+        "count": 10
+      }
+    },
+    "9574P501": {
+      "productCode": "9574P501",
+      "productUrl": "https://www.viator.com/tours/Krabi/1-Day-Khao-Sok-Jungle-Safari-and-2-Days-Cheow-Lan-Lake-Explorer-from-Krabi/d348-9574P501?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.7380953,
+        "count": 42
+      }
+    },
+    "106324P1": {
+      "productCode": "106324P1",
+      "productUrl": "https://www.viator.com/tours/Surat-Thani/2-day-1-night-Lake-Tour-superior/d32631-106324P1?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.75,
+        "count": 4
+      }
+    },
+    "9574P166": {
+      "productCode": "9574P166",
+      "productUrl": "https://www.viator.com/tours/Krabi/Cheow-Larn-Lake-Raft-House-Adventure-from-Krabi/d348-9574P166?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.4210525,
+        "count": 19
+      }
+    },
+    "75685P18": {
+      "productCode": "75685P18",
+      "productUrl": "https://www.viator.com/tours/South-Africa/Secret-Lake-Over-Night/d11-75685P18?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 5,
+        "count": 8
+      }
+    },
+    "27613P26": {
+      "productCode": "27613P26",
+      "productUrl": "https://www.viator.com/tours/Phuket/2-Days-Khao-Sok-Overnight-at-Cheow-Lan-Lake/d349-27613P26?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": null
+    },
+    "29454P138": {
+      "productCode": "29454P138",
+      "productUrl": "https://www.viator.com/tours/Ko-Phi-Phi-Don/2-Day-Cheow-Lan-Lake-Discovery/d40944-29454P138?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
+      "fromPrice": null,
+      "rating": null
+    },
+    "110534P891": {
+      "productCode": "110534P891",
+      "productUrl": "https://www.viator.com/tours/Phuket/Cheow-Lan-Lake-Tour-with-Diamond-Cave-Kayaking-from-Phuket/d349-110534P891?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 540,
+        "toMinutes": 540
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.5,
+        "count": 4
+      }
+    },
+    "9574P262": {
+      "productCode": "9574P262",
+      "productUrl": "https://www.viator.com/tours/Krabi/Day-Tour-by-Longtail-Boat-on-Cheow-Lan-Lake-in-Khao-Sok-National-Park-from-Krabi/d348-9574P262?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 630,
+        "toMinutes": 630
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.081081,
+        "count": 37
+      }
+    },
+    "452995P23": {
+      "productCode": "452995P23",
+      "productUrl": "https://www.viator.com/tours/Phuket/Cheow-Lan-Lake-and-Samet-Nangshe-Day-Trip/d349-452995P23?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 600,
+        "toMinutes": 720
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.8333335,
+        "count": 12
+      }
+    },
+    "5557610P22": {
+      "productCode": "5557610P22",
+      "productUrl": "https://www.viator.com/tours/Northern-Thailand/Phuket-All-Inclusive-Cheow-Lan-Lake-Diamond-Cave-Hike-Kayak/d22518-5557610P22?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 720,
+        "toMinutes": 840
+      },
+      "fromPrice": null,
+      "rating": null
+    },
+    "110534P19": {
+      "productCode": "110534P19",
+      "productUrl": "https://www.viator.com/tours/Krabi/One-Day-Tour-Khao-Sok-Cheow-Larn-Lake-from-Krabi/d348-110534P19?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 540,
+        "toMinutes": 600
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.115854,
+        "count": 164
+      }
+    },
+    "5677291P14": {
+      "productCode": "5677291P14",
+      "productUrl": "https://www.viator.com/tours/Khao-Lak/Khao-Lak-Cheow-Lan-Lake-Day-Trip-with-Longtail-Boat-and-Lunch/d23786-5677291P14?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 480,
+        "toMinutes": 480
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 5,
+        "count": 2
+      }
+    },
+    "5567066P21": {
+      "productCode": "5567066P21",
+      "productUrl": "https://www.viator.com/tours/Krabi/Cheow-Lan-Lake-Adventure-from-Krabi-with-Cave-and-Floating-Lunch/d348-5567066P21?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 600,
+        "toMinutes": 600
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.5,
+        "count": 6
+      }
+    },
+    "110534P603": {
+      "productCode": "110534P603",
+      "productUrl": "https://www.viator.com/tours/Khao-Lak/Amazing-One-Day-Trip-At-Cheow-Larn-Lake-From-Khao-Lak/d23786-110534P603?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 540,
+        "toMinutes": 600
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.465909,
+        "count": 88
+      }
+    }
+  }
+}
