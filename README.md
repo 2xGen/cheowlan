@@ -1,6 +1,6 @@
 # CheowLanLake.org
 
-Independent, server-rendered Cheow Lan Lake trip planner. Next.js App Router, TypeScript, local editorial data and owner-supplied stock media. No accounts, public database or runtime Viator API calls are required.
+Independent, server-rendered Cheow Lan Lake trip planner. Next.js App Router, TypeScript, local editorial data and owner-supplied stock media. No accounts, public database or runtime Viator API calls are required. Visitor and page-view counts use Vercel Web Analytics after the site is deployed on Vercel.
 
 ## Run locally
 
@@ -34,4 +34,4 @@ Original photos stay in `media/`. Optimized copies are in `public/images/`. Run 
 
 ## Deploy later
 
-Use `cheowlanlake` as the project root, Node 22.x and the Next.js preset. Connect `cheowlanlake.org` when ready. Preview deployments disallow crawling; production allows it.
+Use `cheowlanlake` as the project root, Node 22.x and the Next.js preset. Connect `cheowlanlake.org` when ready. Preview deployments disallow crawling; production allows it. Enable Web Analytics on the Vercel project so `<Analytics />` can count visitors and page views.
